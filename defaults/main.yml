@@ -1,6 +1,6 @@
 ---
 # defaults file for trivy
-trivy_ver: 0.76.2
+trivy_ver: 0.77.0
 trivy_mirror: https://github.com/aquasecurity/trivy/releases/download
 trivy_arch_map:
   aarch64: ARM64
@@ -1893,3 +1893,17 @@ trivy_checksums:
     macOS-64bit: sha256:e08bb9ea449ecf66c6bfb03cbb8697c503ff33d35fc585c9747e3eaeb7ed4c7b
     # https://github.com/aquasecurity/trivy/releases/download/v0.76.2/trivy_0.76.2_macOS-ARM64.tar.gz
     macOS-ARM64: sha256:ae7ea358326960406b703c77b2ac490190797d80b306b5b50c2a27221da0a5b8
+  # https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_checksums.txt
+  '0.77.0':
+    # https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_Linux-64bit.tar.gz
+    Linux-64bit: sha256:c9504e6ff8184b91e8e7266c84ad8538f76347f1e5488e07cb083855883cd9a6
+    # https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_Linux-ARM64.tar.gz
+    Linux-ARM64: sha256:fd74c0251b136a68532f1cdbe38c3a52c2da1b4f11b0b81f643babfbc36ca595
+    # https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_Linux-PPC64LE.tar.gz
+    Linux-PPC64LE: sha256:2e4e38eea68318fa2b67bf021f9c428f9c0ef2349c480176d70ffa82e04940c3
+    # https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_Linux-s390x.tar.gz
+    Linux-s390x: sha256:9a2c22b565367554d6c50de150d0427f6fc5012da7dc9bc4ed0a5b97c69c728f
+    # https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_macOS-64bit.tar.gz
+    macOS-64bit: sha256:80418b41b3371b2013a28d438f6051e0d430ba6619a71efb4bcb423b367fdfd7
+    # https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_macOS-ARM64.tar.gz
+    macOS-ARM64: sha256:83a0ed9b360e31c07b9bdfed3dadea01136f83fbe3b7f6f57112b2aa033783c5

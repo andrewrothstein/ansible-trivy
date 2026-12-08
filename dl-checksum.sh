@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 set -e
-DIR=~/Downloads
+DIR=$(mktemp -d)
+trap 'rm -rf "$DIR"' EXIT
 APP=trivy
 MIRROR=https://github.com/aquasecurity/${APP}/releases/download
 
@@ -28,11 +29,7 @@ dl_ver() {
     local mirror=$MIRROR/v${ver}
 
     local checksums=${APP}_${ver}_checksums.txt
-    if [ ! -e "$DIR/$checksums" ];
-    then
-        curl -fsSL --proto '=https' --tlsv1.2 -o "$DIR/$checksums" "$mirror/$checksums"
-    fi
-
+    curl -fsSL --proto '=https' --tlsv1.2 -o "$DIR/$checksums" "$mirror/$checksums"
 
     printf "  # %s\n" "$mirror/$checksums"
     printf "  '%s':\n" "$ver"
@@ -45,6 +42,6 @@ dl_ver() {
     dl "$ver" "$checksums" macOS ARM64
 }
 
-for v in "${@:-0.76.2}"; do
+for v in "${@:-0.77.0}"; do
     dl_ver "$v"
 done
